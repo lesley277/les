@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+
+<link rel="stylesheet" href="contact.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+/* ===== GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #0f172a, #000);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ===== NAVBAR ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00e5ff;
+    text-shadow: 0 0 10px #00e5ff;
+}
+
+nav a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(to bottom, rgba(0,229,255,0.1), transparent);
+}
+
+.hero h1 {
+    font-size: 60px;
+    animation: fadeDown 1.2s ease-in-out;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #cbd5e1;
+    animation: fadeUp 1.5s ease-in-out;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 12px 30px;
+    background: #00e5ff;
+    border: none;
+    border-radius: 30px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #00e5ff;
+}
+
+/* ===== PRODUCTS PREVIEW ===== */
+.section {
+    padding: 60px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #00e5ff;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(0,229,255,0.2);
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+    backdrop-filter: blur(10px);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #00e5ff;
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 15px 0 5px;
+}
+
+.price {
+    color: #00e5ff;
+    font-weight: bold;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.6);
+    margin-top: 40px;
+    color: #94a3b8;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeDown {
+    from {opacity: 0; transform: translateY(-30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeUp {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* floating glow dots */
+.glow {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: #00e5ff;
+    filter: blur(120px);
+    opacity: 0.2;
+    animation: float 6s infinite alternate;
+}
+
+@keyframes float {
+    from {transform: translateY(0);}
+    to {transform: translateY(50px);}
+}
+/* WHATSAPP FLOAT */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 18px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 0 15px #25D366;
+}
+
+</style>
+
+
+</head>
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+Patcom<span> Technologies</span>
+</div>
+
+<ul>
+
+<li><a href=".html">Home</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>Get In Touch</h1>
+
+<p>
+Need assistance or looking for quality computer accessories?
+We're only one call away.
+</p>
+
+</section>
+
+<section class="contact-container">
+
+<div class="card">
+
+<i class="fas fa-phone"></i>
+
+<h2>Phone</h2>
+
+<p>+27 73 521 8499</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-map-marker-alt"></i>
+
+<h2>Address</h2>
+
+<p>
+
+70 Harrison Street<br>
+New Town <br>
+Johannesburg<br>
+South Africa
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-envelope"></i>
+
+<h2>Email</h2>
+
+<p>thabombuh@icloud.com</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-clock"></i>
+
+<h2>Business Hours</h2>
+
+<p>
+
+Mon - Fri<br>
+
+08:00 - 17:00
+
+<br>sat & pub holidays<br>
+
+09:00 - 15:00
+
+</p>
+
+</div>
+
+</section>
+
+<section class="map-section">
+
+<h2>Find Our Store</h2>
+
+<iframe
+src="https://www.google.com/maps?q=Johannesburg&output=embed">
+</iframe>
+
+</section>
+
+<a href="https://wa.me/27735218499" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<footer>
+
+<p>
+
+© 2026 Patcom Technologies
+
+</p>
+
+</footer>
+
+</body>
+</html>

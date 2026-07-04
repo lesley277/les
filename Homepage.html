@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">`
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patcom Technologies </title>
+
+<style>
+/* ===== GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #0f172a, #000);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ===== NAVBAR ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00e5ff;
+    text-shadow: 0 0 10px #00e5ff;
+}
+
+nav a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(to bottom, rgba(0,229,255,0.1), transparent);
+}
+
+.hero h1 {
+    font-size: 60px;
+    animation: fadeDown 1.2s ease-in-out;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #cbd5e1;
+    animation: fadeUp 1.5s ease-in-out;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 12px 30px;
+    background: #00e5ff;
+    border: none;
+    border-radius: 30px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #00e5ff;
+}
+
+/* ===== PRODUCTS PREVIEW ===== */
+.section {
+    padding: 60px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #00e5ff;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(0,229,255,0.2);
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+    backdrop-filter: blur(10px);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #00e5ff;
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 15px 0 5px;
+}
+
+.price {
+    color: #00e5ff;
+    font-weight: bold;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.6);
+    margin-top: 40px;
+    color: #94a3b8;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeDown {
+    from {opacity: 0; transform: translateY(-30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeUp {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* floating glow dots */
+.glow {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: #00e5ff;
+    filter: blur(120px);
+    opacity: 0.2;
+    animation: float 6s infinite alternate;
+}
+
+@keyframes float {
+    from {transform: translateY(0);}
+    to {transform: translateY(50px);}
+}
+/* WHATSAPP FLOAT */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 18px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 0 15px #25D366;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="glow" style="top:10%; left:10%;"></div>
+<div class="glow" style="bottom:10%; right:10%;"></div>
+
+<header>
+    <div class="logo">⚡ Patcom Technologies</div>
+    <nav>
+			
+        <a href="product page.html">Products</a>
+      
+        <a href="Contactpage.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Power Up Your Setup</h1>
+    <p>High-quality RAM, SSDs, GPUs & computer accessories at unbeatable prices</p>
+    <a href="product page.html" <button class="btn">Shop Now</button> </a>
+</section>
+
+<section class="section">
+    <h2>🔥 Featured Products</h2>
+
+    <div class="products">
+
+        <div class="card">
+           <a href="Productsss.html"><img src="DDR4.Jpg" alt=""></a>
+            <h3>DDR4 RAM 16GB</h3>
+            <p class="price">R 899</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704" alt="">
+            <h3>512GB SSD</h3>
+            <p class="price">R 799</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea" alt="">
+            <h3>Gaming Mouse</h3>
+            <p class="price">R 299</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1611078489935-0cb964de46d6" alt="">
+            <h3>Mechanical Keyboard</h3>
+            <p class="price">R 650</p>
+		
+		
+			
+
+        </div>
+<!-- WhatsApp Button -->
+<br>
+<a class="whatsapp"
+   href="https://wa.me/27735218499?text=Hi%20I%20want%20to%20buy%20computer%20parts"
+   target="_blank">
+   WhatsApp Us
+</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Patcom Technologies | Built for performance & speed ⚡
+</footer>
+
+</body>
+</html>

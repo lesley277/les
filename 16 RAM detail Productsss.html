@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f1a;
+      color: white;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 40px;
+      gap: 40px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .product-image {
+      flex: 1;
+      min-width: 280px;
+      text-align: center;
+    }
+
+    .product-image img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,255,255,0.3);
+    }
+
+    .product-info {
+      flex: 1;
+      min-width: 280px;
+      background: #1a1a2e;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,255,255,0.2);
+    }
+
+    .product-title {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #00eaff;
+    }
+
+    .price {
+      font-size: 22px;
+      margin: 10px 0;
+      color: #00ff88;
+    }
+
+    .description {
+      line-height: 1.6;
+      margin-bottom: 20px;
+      color: #ccc;
+    }
+
+    .specs {
+      margin-bottom: 20px;
+    }
+
+    .specs li {
+      margin: 6px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #00eaff;
+      color: black;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #00ff88;
+    }
+
+    .back {
+      display: block;
+      margin-top: 20px;
+      color: #aaa;
+      text-decoration: none;
+    }
+
+    .back:hover {
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- PRODUCT IMAGE -->
+    <div class="product-image">
+      <img src="DDR4.jpg" alt="Product Image">
+    </div>
+
+    <!-- PRODUCT DETAILS -->
+    <div class="product-info">
+
+      <div class="product-title">16GB DDR4 RAM</div>
+
+      <div class="price">R899</div>
+
+      <div class="description">
+        Upgrade your PC performance with high-speed DDR4 memory.
+        Perfect for gaming, multitasking, and heavy applications.
+        Designed for stability and speed.
+      </div>
+
+      <ul class="specs">
+        <li>Capacity: 16GB</li>
+        <li>Type: DDR4</li>
+        <li>Speed: 3200MHz</li>
+        <li>Warranty: 1 Year</li>
+      </ul>
+
+      <a class="btn" href="https://wa.me/2735218499?text=Hi%20I'm%20interested%20in%2016GB%20DDR4%20RAM">Buy on WhatsApp</a>
+
+      <a class="back" href="Product page.html"> Back to Products</a>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

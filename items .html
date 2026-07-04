@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Details | TechVault</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0b1220;
+    color: white;
+    padding: 30px;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+button {
+    padding: 12px;
+    width: 100%;
+    background: #00e5ff;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1 id="name"></h1>
+    <h2 id="price"></h2>
+    <p id="desc">High performance computer RAM.</p>
+
+    <button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+
+const name = params.get("name");
+const price = params.get("price");
+
+document.getElementById("name").innerText = name;
+document.getElementById("price").innerText = "R " + price;
+
+function addToCart(){
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    cart.push({name, price});
+    localStorage.setItem("cart", JSON.stringify(cart));
+    alert("Added to cart");
+}
+</script>
+
+</body>
+</html>
